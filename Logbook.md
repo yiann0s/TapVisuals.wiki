@@ -1,6 +1,6 @@
 21-5-2020
 * upload code to git.
--_Next objective_: check and implement the Wi-fi Direct capability.
+* _Next objective_: check and implement the Wi-fi Direct capability.
 
 26-5-2020
 * gave up on the idea of  Wi-fi Direct capability and went for pure java code, for more versatility.
